@@ -1,0 +1,110 @@
+nav{
+    background: linear-gradient(90deg, #734297, #6b3c99);
+    padding:15px 0;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+nav a{
+    position:relative;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    padding:8px 15px;
+    border-radius:20px;
+    transition:0.3s ease;
+    overflow:hidden;
+}
+
+/* Sliding background effect */
+nav a::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:white;
+    transition:0.4s;
+    border-radius:20px;
+    z-index:0;
+}
+
+nav a:hover::before{
+    left:0;
+}
+
+nav a:hover{
+    color:#4b0082;
+}
+
+nav a span{
+    position:relative;
+    z-index:1;
+}
+
+/* Active page style */
+nav a.active{
+    background:white;
+    color:#4b0082;
+}
+
+body {
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+    background: linear-gradient(135deg, #bb86e1, #784f96);
+    color: white;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: rgba(255,255,255,0.2);
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.image-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.image-box img {
+    width: 180px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
